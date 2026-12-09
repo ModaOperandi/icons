@@ -37,7 +37,7 @@
     "@svgr/core": "^8.1.0",
     "@svgr/plugin-jsx": "^8.1.0",
     "@types/react": "^19.3.3",
-    "cz-conventional-changelog": "^6.0.0",
+    "cz-conventional-changelog": "^6.1.0",
     "fs-extra": "^11.4.1",
     "glob": "^15.0.0",
     "hast-util-to-html": "^9.0.7",
